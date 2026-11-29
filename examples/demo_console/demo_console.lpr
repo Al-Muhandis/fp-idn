@@ -3,7 +3,7 @@ program demo_console;
 {$mode objfpc}{$H+}
 
 uses
-  SysUtils, fpidn;
+  SysUtils, fpidn_rt;
 
 begin
   Writeln('UnicodeToIDN: ', UnicodeToIDN(''пример.рф''));
